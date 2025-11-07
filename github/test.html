@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <script>
+    // 测试POST接口（教师注册示例）
+    fetch('http://54.147.153.231:8080/register/teacher', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        teacher_id: '123',
+        name: '测试教师',
+        password: '123456'
+      })
+    })
+    .then(res => res.json())
+    .then(data => console.log('接口响应：', data))
+    .catch(err => console.error('接口异常：', err));
+  </script>
+</body>
+</html>
